@@ -1,5 +1,14 @@
-## Hi there 👋
+## Hi, I'm Arnav Kale
+A CS UG at BITS Pilani, KK Birla Goa Campus, passionate about cybersecurity and solving problems.
 
+Reach me at: https://www.linkedin.com/in/arnav-kale-2b7394310/
+
+#### Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 <!--
 **rnv616/rnv616** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
